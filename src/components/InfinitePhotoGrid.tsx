@@ -96,7 +96,7 @@ export default function InfinitePhotoGrid() {
               className="text-center py-8"
             >
               <p className="text-slate-500">
-                You've reached the end of your photo collection ✨
+                You have reached the end of your photo collection ✨
               </p>
             </motion.div>
           )}
